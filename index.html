@@ -51,7 +51,8 @@
         <button class="nav-button" data-mode="expedition"><svg class="icon"><use href="#i-compass"/></svg> Expeditions</button>
       </nav>
       <div class="top-actions">
-        <button class="secondary online-button" id="online-button" aria-label="Play Online"><span class="presence"></span><svg class="icon"><use href="#i-users"/></svg><span>Play Online</span></button>
+        <button class="secondary online-button" id="online-button" aria-label="Play Online" style="display:none"><span class="presence"></span><svg class="icon"><use href="#i-users"/></svg><span>Play Online</span></button>
+        <!-- hidden in the static build: online rooms need the game server (WebSocket + SQLite) -->
         <button class="icon-button sound-button" id="sound-button" aria-label="Toggle audio" aria-pressed="false"><svg class="icon"><use href="#i-mute"/></svg></button>
       </div>
     </div>

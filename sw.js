@@ -1,4 +1,5 @@
-const cacheName = 'burrow-brigade-7a783c45afb913db';
+/* publish-v2 */
+const cacheName = 'burrow-brigade-207559';
 const files = ['/', '/index.html', '/style.css', '/game.js', '/mark.svg', '/app.webmanifest',
   '/apple-touch-icon.png', '/app-icon-192.png', '/app-icon-512.png'];
 self.addEventListener('install', event => {
